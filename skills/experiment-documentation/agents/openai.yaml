@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Documentation"
+  short_description: "Document experiments as evidence-bound decision records"
+  default_prompt: "Use $experiment-documentation to draft an evidence-bound experiment record and apply only the updates this request authorizes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CRO Compounded Uplift Sheet"
+  short_description: "Build a simple, validated experiment compounding sheet"
+  default_prompt: "Use $cro-compounded-uplift-sheet to build, adapt, and validate the compounded uplift sheet (Google Sheets or Excel) for this business's primary outcome."

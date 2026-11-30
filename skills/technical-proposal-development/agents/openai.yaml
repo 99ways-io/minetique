@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Proposal Development"
+  short_description: "Turn discovery into decision-ready technical proposals"
+  default_prompt: "Use $technical-proposal-development to turn this discovery evidence into a decision-ready proposal with outcome-based scope, responsibilities, estimates, and next steps."

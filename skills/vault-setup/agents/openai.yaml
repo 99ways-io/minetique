@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vault Setup"
+  short_description: "Set up a new vault or onboard a contributor"
+  default_prompt: "Use $vault-setup to register me as the owner of this vault, create my personal page, register the contexts I work in, and check that the remote is private."

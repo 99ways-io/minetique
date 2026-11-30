@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pending Change Triage"
+  short_description: "Turn pending work into knowledge before committing"
+  default_prompt: "Use $pending-change-triage to read the uncommitted working sets, fold what they establish into the right subject accounts, keep only artifacts that still earn a place, and propose a commit plan."

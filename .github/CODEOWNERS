@@ -1,0 +1,9 @@
+# Upstream maintainers review the engine: control plane, tooling, and CI.
+# In your own vault, replace these handles with yours or delete this file.
+/AGENTS.md @ishto7
+/ARCHITECTURE.md @ishto7
+/SOUL.md @ishto7
+/workflows.md @ishto7
+/.github/ @ishto7
+/.githooks/ @ishto7
+/scripts/ @ishto7

@@ -1,0 +1,37 @@
+name: Validate vault structure
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate repository invariants
+        run: python scripts/validate_structure.py
+      - name: Validate contributor and structure tooling
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Validate skill scripts
+        run: |
+          for dir in skills/*/scripts; do
+            if ls "$dir"/test_*.py >/dev/null 2>&1; then
+              echo "::group::$dir"
+              python -m unittest discover -s "$dir" -p 'test_*.py'
+              echo "::endgroup::"
+            fi
+          done
+      - name: Summarize contributor ownership and credibility signals
+        if: github.event_name == 'pull_request'
+        run: |
+          python scripts/contributor.py audit --markdown \
+            --range "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}" \
+            >> "$GITHUB_STEP_SUMMARY"

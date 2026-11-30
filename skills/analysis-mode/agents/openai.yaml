@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analysis Mode"
+  short_description: "Build evidence-bound analytics analyses and dashboards"
+  default_prompt: "Use $analysis-mode to define metrics, grade instrumentation readiness, and build decision-ready analytics dashboards and documentation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversation Harvest"
+  short_description: "Batch-learn from past Claude and Codex sessions"
+  default_prompt: "Use $conversation-harvest to snapshot past Claude Code and Codex transcripts, condense them, extract sourced evidence cards per subject, and fold only the supported delta into the wiki, updating the harvest manifest."

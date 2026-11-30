@@ -1,0 +1,14 @@
+# Local environments and editor state
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+.obsidian/
+
+# Local staging: durable findings move into tracked wiki/ and skills/ before handoff
+tmp/
+/files/
+/output/
+log.md
+logs/entries/
