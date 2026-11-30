@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Platform Analytics Architecture"
+  short_description: "Design unified analytics identity and data architecture"
+  default_prompt: "Use $cross-platform-analytics-architecture to design the identity, event, billing, warehouse, and ad-feedback architecture for this funnel."

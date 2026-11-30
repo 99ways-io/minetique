@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+set -eu
+exec python3 "$(git rev-parse --show-toplevel)/scripts/contributor.py" check-commit-author

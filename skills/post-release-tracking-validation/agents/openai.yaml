@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post-Release Tracking Validation"
+  short_description: "Assess analytical readiness after tracking releases"
+  default_prompt: "Use $post-release-tracking-validation to determine what can be trusted, measured, and reported after this tracking release."

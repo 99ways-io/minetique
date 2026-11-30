@@ -1,0 +1,11 @@
+[project]
+name = "minetique"
+version = "0.1.0"
+description = "Tooling for a Minetique vault: a living context system that people and their agents maintain together."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+package = false

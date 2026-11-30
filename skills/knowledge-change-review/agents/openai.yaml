@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Change Review"
+  short_description: "Review knowledge edits before they become canonical"
+  default_prompt: "Use $knowledge-change-review to inspect these proposed documentation changes and determine what should be kept, revised, reverted, consolidated, or deleted before commit."

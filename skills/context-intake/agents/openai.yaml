@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Intake"
+  short_description: "Onboard, refresh, migrate, and validate entity context"
+  default_prompt: "Use $context-intake to onboard, migrate, refresh, or validate this entity's structured context, including its privacy scope and any available legacy context."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fetch Loom Transcript"
+  short_description: "Fetch transcript text from Loom videos"
+  default_prompt: "Use $fetch-loom-transcript to retrieve a Loom video transcript from this URL: <paste Loom URL>."
