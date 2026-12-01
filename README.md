@@ -85,4 +85,6 @@ Minetique grew out of LLM Wiki, the knowledge system a small analytics and exper
 
 ## License
 
-[MIT](LICENSE)
+Minetique belongs to 99Ways (Nazari Ecom Solutions) and is free to use under the [PolyForm Shield License 1.0.0](LICENSE). You may use, change, and share it for any purpose except providing a product that competes with Minetique or with a product 99Ways provides using it; a hosted Minetique service counts as competing. Because of that limit, Minetique is source-available and does not meet the OSI definition of open source. What you write into your own vault is yours.
+
+Versions published before 1 December 2026 were released under the MIT license.

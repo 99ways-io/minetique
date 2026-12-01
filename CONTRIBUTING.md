@@ -29,4 +29,8 @@ Minetique improves when a lesson learned inside one vault becomes a mechanism ev
 
 5. Open a pull request that names the failure or evidence that motivated the change. Maintainers review doctrine, tooling, and CI changes (see `.github/CODEOWNERS`).
 
+## Contribution terms
+
+By opening a pull request, you confirm that you wrote the contribution or have the right to submit it, and you grant Nazari Ecom Solutions, trading as 99Ways, a perpetual, worldwide, royalty-free license to use, change, distribute, and relicense it under any terms, including this repository's [license](LICENSE).
+
 Write the way the vault asks its agents to write: dense, direct, and decision-useful (`SOUL.md` and the direct-claim review in `workflows.md`).
