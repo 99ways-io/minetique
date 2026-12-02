@@ -30,7 +30,17 @@ Every claim carries an evidence state (verified, supported, reported, or inferre
 
 ## Quick start
 
-1. Make your own **private** copy. On GitHub, use this repository as a template and choose *Private*; or clone it, rename the remote to `upstream`, and push to a private repository of your own. A public fork exposes everything you later put in it.
+1. Make your own **private** copy. Clone this repository, keep it as `upstream` for later updates, and push your copy to an empty private repository on any Git host:
+
+   ```bash
+   git clone https://github.com/99ways-io/minetique.git my-vault
+   cd my-vault
+   git remote rename origin upstream
+   git remote add origin <your-private-repository-url>
+   git push -u origin main
+   ```
+
+   A clone keeps Minetique's history, so `git merge upstream/main` brings in later improvements. Don't fork it on GitHub: a fork of a public repository is public, and so is everything you later put in it.
 2. Open the folder with your agent, for example by running `claude` or `codex` in its root.
 3. Ask the agent to set up the vault. It runs `python3 scripts/contributor.py whoami`, finds an empty registry, and walks you through [`$vault-setup`](skills/vault-setup/SKILL.md): it registers you as the owner, creates your personal page, registers the contexts you work in with their privacy scopes, and helps you make `SOUL.md` yours.
 4. Bring what you already know. Point the agent at your old wiki, notes vault, `CLAUDE.md` or `AGENTS.md` files, chat exports, or a handoff document, or just ask it to look. [`$knowledge-migration`](skills/knowledge-migration/SKILL.md) finds your sources, including ones you didn't mention, and moves them into the vault. Where an old system conflicts with the vault's rules, it keeps what you needed and drops what didn't work. It also checks that you no longer need the old systems before anything is retired.
