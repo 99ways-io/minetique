@@ -2,9 +2,9 @@
 
 **Document yourself. Scale yourself.**
 
-Get something right once, and your AI agents learn what made it right. Next time they do it your way, down to the details, and the lesson carries into everything else you do.
+Get something right once, and your AI agents learn what made it right. Next time they can do it your way, down to the details, and the lesson carries into the rest of your work wherever it applies.
 
-Minetique is the knowledge base that makes this work. You and your agents build it from your own work: how you reached your best results, the decisions behind them, the methods that hold across projects, and the procedures you repeat. It is a folder of markdown and small tools, kept in git, that your agents read before they act and update at the checkpoints of real work. Each result you get right raises the standard for everything after it.
+Minetique is the knowledge base that makes this work. You and your agents build it from your own work: how you reached your best results, the decisions behind them, the methods that hold across projects, and the procedures you repeat. It is a folder of markdown and small tools, kept in git, that your agents read before they act and update at the checkpoints of real work. Each result you get right raises the standard for the work that follows.
 
 It works for anyone, in any position:
 
@@ -28,7 +28,7 @@ A vault separates four kinds of knowledge so an agent loads only what a task nee
 
 The control plane tells agents how to behave: [`AGENTS.md`](AGENTS.md) (startup, learning, priorities, constraints), [`workflows.md`](workflows.md) (retrieval, evidence, editing, verification), [`ARCHITECTURE.md`](ARCHITECTURE.md) (canonical homes), [`SOUL.md`](SOUL.md) (taste and judgment), and [`index.md`](index.md) (routing).
 
-When a result is right, the agent records what made it right where the next run will look, so the next run starts from it. A lesson is filed first in the account of the entity it came from; when it holds beyond that entity, the agent promotes the mechanism to a domain playbook and updates every skill it changes, while identifying details stay inside the entity's boundary. Learning happens during work, at meaningful checkpoints, without a separate request.
+When you confirm a result is right, the agent records what made it right where the next run of that work looks first. Each lesson is split where it is learned: facts that belong to one entity stay in its account, while the mechanism behind them goes straight into a domain playbook with its evidence state and scope, and every skill it changes is updated in the same pass. Learning happens during work, at meaningful checkpoints, without a separate request.
 
 Claims that matter carry an evidence state (verified, supported, reported, or inferred) and their provenance, so the agent repeats what was proven and knows what was a guess. Corrections rewrite the account in place, so the vault holds one current view of each subject.
 
@@ -48,7 +48,7 @@ Claims that matter carry an evidence state (verified, supported, reported, or in
 2. Open the folder with your agent, for example by running `claude` or `codex` in its root.
 3. Ask the agent to set up the vault. It runs `python3 scripts/contributor.py whoami`, finds an empty registry, and walks you through [`$vault-setup`](skills/vault-setup/SKILL.md): it registers you as the owner, creates your personal page, registers the contexts you work in with their privacy scopes, and helps you make `SOUL.md` yours.
 4. Bring what you already know. Point the agent at your old wiki, notes vault, `CLAUDE.md` or `AGENTS.md` files, chat exports, or a handoff document, or just ask it to look. [`$knowledge-migration`](skills/knowledge-migration/SKILL.md) finds your sources, including ones you didn't mention, and moves them into the vault. Where an old system conflicts with the vault's rules, it keeps what you needed and drops what didn't work. It also checks that you no longer need the old systems before anything is retired.
-5. Work as usual. When something comes out right, ask the agent to record what made it right. Onboard a client or a project, document an experiment, or harvest past conversations; the agent files what it learns in the right layer.
+5. Work as usual. When something comes out right, say so, and the agent records what made it right. Onboard a client or a project, document an experiment, or harvest past conversations; the agent files what it learns in its layer.
 
 Requirements: git and Python 3.12 or newer (standard library only). Check the vault at any time:
 
@@ -70,7 +70,7 @@ Descriptions are in [`indexes/skills.md`](indexes/skills.md). Two seed domain pl
 ## Privacy
 
 - Keep your vault private. This repository holds no personal or client data; yours will.
-- Each entity's profile declares who owns its information and whether it is `private`, `shared`, or `public`. Agents keep entity context inside that boundary and carry a lesson out of it only as an anonymized mechanism, with the owner's approval.
+- Each entity's profile declares who owns its information and whether it is `private`, `shared`, or `public`. Agents keep entity context inside that boundary and carry a lesson out of it only as a cleanly anonymized mechanism, or in another form with the owner's approval and within the entity's own rules.
 - If you work for an employer, check its policy on where company information may be stored before putting any in a personal vault.
 - Credentials never belong in the vault.
 
@@ -78,7 +78,7 @@ Descriptions are in [`indexes/skills.md`](indexes/skills.md). Two seed domain pl
 
 - What you get right once should not have to be learned again.
 - A lesson should travel as far as it holds.
-- People should own the record of themselves.
+- People should own the document of themselves.
 - Shared knowledge is shared deliberately, never extracted by default.
 - Remembering less, but remembering truer, beats storing everything.
 - Knowledge keeps its provenance, uncertainty, contradictions, and history of change.

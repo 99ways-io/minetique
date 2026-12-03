@@ -8,7 +8,7 @@ tags: [minetique, knowledge-base, llm-wiki]
 
 # Minetique Overview
 
-A Minetique vault is a knowledge base its owner and their agents build from their own work: a persistent, agent-maintained, compounding wiki. It records what made a result right so the next run repeats it at the same quality without reconstructing understanding from raw sources, and it promotes each lesson to wherever it applies, so experience compounds across projects. It preserves decision context, preferences, domain playbooks, entity state, and executable procedures. It serves whoever owns it: one person documenting their own work and life, an employee carrying what worked across projects and managers, a freelancer with several clients, or a team where what one person gets right becomes everyone's standard.
+A Minetique vault is a knowledge base its owner and their agents build from their own work: a persistent, agent-maintained, compounding wiki. It records what made a result right so the next run can work to the same standard without reconstructing understanding from raw sources, and it files the mechanism behind each lesson where every later project can use it, so experience compounds across projects. It preserves decision context, preferences, domain playbooks, entity state, and executable procedures. It serves whoever owns it: one person documenting their own work and life, an employee carrying what worked across projects and managers, a freelancer with several clients, or a team where what one person gets right becomes everyone's standard.
 
 ## Division of Labor
 
@@ -29,7 +29,7 @@ The structural contract is [[ARCHITECTURE]], navigation starts at [[index]], and
 ## What It Believes
 
 - What you get right once should not have to be learned again, and a lesson should travel as far as it holds.
-- People should own the record of themselves; shared knowledge is shared deliberately and never extracted by default.
+- People should own the document of themselves; shared knowledge is shared deliberately and never extracted by default.
 - Remembering less, but remembering truer, beats storing everything.
 - Knowledge keeps its provenance, uncertainty, contradictions, and history of change.
 - Human judgment decides what matters; agents maintain coherence and make it useful.
