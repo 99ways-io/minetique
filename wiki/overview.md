@@ -2,13 +2,13 @@
 type: overview
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 tags: [minetique, knowledge-base, llm-wiki]
 ---
 
 # Minetique Overview
 
-A Minetique vault is a persistent, agent-maintained, compounding wiki: an evolving synthesis that preserves decision context, preferences, domain playbooks, entity state, and executable procedures so future agents act accurately without reconstructing understanding from raw sources on every task. It serves whoever owns it: one person documenting their own work and life, an employee carrying context across projects and managers, a freelancer with several clients, or a team building shared memory.
+A Minetique vault is a knowledge base its owner and their agents build from their own work: a persistent, agent-maintained, compounding wiki. It records what made a result right so the next run can work to the same standard without reconstructing understanding from raw sources, and it files the mechanism behind each lesson where every later project can use it, so experience compounds across projects. It preserves decision context, preferences, domain playbooks, entity state, and executable procedures. It serves whoever owns it: one person documenting their own work and life, an employee carrying what worked across projects and managers, a freelancer with several clients, or a team where what one person gets right becomes everyone's standard.
 
 ## Division of Labor
 
@@ -28,7 +28,8 @@ The structural contract is [[ARCHITECTURE]], navigation starts at [[index]], and
 
 ## What It Believes
 
-- People should own the record of themselves; shared knowledge is shared deliberately and never extracted by default.
+- What you get right once should not have to be learned again, and a lesson should travel as far as it holds.
+- People should own the document of themselves; shared knowledge is shared deliberately and never extracted by default.
 - Remembering less, but remembering truer, beats storing everything.
 - Knowledge keeps its provenance, uncertainty, contradictions, and history of change.
 - Human judgment decides what matters; agents maintain coherence and make it useful.

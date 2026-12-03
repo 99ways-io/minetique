@@ -1,6 +1,6 @@
 ---
 name: post-project-learning
-description: Distill evidence from completed work or a meaningful checkpoint into maintained knowledge or reusable procedures. Use for substantial synthesis, recurring patterns, user corrections, capability discovery, or an explicit retrospective. Routine artifact retention follows workflows.md.
+description: Distill evidence from completed work or a meaningful checkpoint into maintained knowledge or reusable procedures. Use for substantial synthesis, recurring patterns, user corrections, results the user confirms are right, capability discovery, or an explicit retrospective. Routine artifact retention follows workflows.md.
 ---
 
 # Post-Project Learning

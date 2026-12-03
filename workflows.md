@@ -117,7 +117,7 @@ For substantial work:
 
 ## Learning At Meaningful Checkpoints
 
-Capture durable understanding during investigation, after material corrections, and before handoff. Provisional observations may enter a subject account explicitly marked provisional; promote them to guidance once evidence warrants reliance.
+Capture durable understanding during investigation, after material corrections, when the user confirms a result is right, and before handoff. A confirmed result shows the standard to repeat: record what made it right (the decisions, checks, thresholds, sequence, and details that separate it from a default attempt) and route it like any other lesson, so the next run of that work starts from it. Provisional observations may enter a subject account explicitly marked provisional; promote them to guidance once evidence warrants reliance.
 
 ### Distill maintained knowledge
 
