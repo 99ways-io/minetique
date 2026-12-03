@@ -1,7 +1,7 @@
 [project]
 name = "minetique"
 version = "0.1.0"
-description = "Tooling for a Minetique vault: a living context system that people and their agents maintain together."
+description = "Tooling for a Minetique vault: a knowledge base people and their agents build from their own work, so what they get right once is repeated and built on."
 readme = "README.md"
 license = "LicenseRef-PolyForm-Shield-1.0.0"
 license-files = ["LICENSE"]

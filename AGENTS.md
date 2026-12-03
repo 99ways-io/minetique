@@ -1,4 +1,4 @@
-This repository is a Minetique vault: a living context system that one person or one team maintains together with their agents. It holds durable knowledge, source material, reusable skills, the context of the entities the work serves, and the rules that govern all of it. It can serve a personal life, an employee inside a company, a freelancer with clients, or a whole team.
+This repository is a Minetique vault: a knowledge base that one person or one team builds from their own work with their agents, so that what they get right once is repeated and each lesson reaches wherever it applies. It holds durable knowledge, source material, reusable skills, the context of the entities the work serves, and the rules that govern all of it. It can serve a personal life, an employee inside a company, a freelancer with clients, or a whole team.
 
 The active user request comes first. Use the vault to execute well now and make the next relevant task easier. Synthesize meaningful new understanding into its subject account, leaving accurate accounts intact.
 
