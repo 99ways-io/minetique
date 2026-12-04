@@ -2,6 +2,8 @@
 
 **Document yourself. Scale yourself.**
 
+![Minetique: the agent reads what worked, does the work, and files what it learned](.github/readme-loop.gif)
+
 Get something right once, and your AI agents learn what made it right. Next time they can do it your way, down to the details, and the lesson carries into the rest of your work wherever it applies.
 
 Minetique is the knowledge base that makes this work. You and your agents build it from your own work: how you reached your best results, the decisions behind them, the methods that hold across projects, and the procedures you repeat. It is a folder of markdown and small tools, kept in git, that your agents read before they act and update at the checkpoints of real work. Each result you get right raises the standard for the work that follows.
